@@ -1,4 +1,7 @@
 
+RATIONALE
+-
+
 Here listed all upcoming improvements, emergency bugfixes, benchmarks and ... well ... disadvantages of DNSP
 Focus on:
  - anonimity
@@ -26,3 +29,5 @@ BENCHMARKING
 - benchmark always spots interesting stuff. do it.
 
 
+See you online !
+M
