@@ -1,6 +1,11 @@
-Welcome to the DNSProxy wiki!
 
-Here I list upcoming improvements, emergency bugfixes, benchmarks and ... well ... disadvantages of DNSP
+Here listed all upcoming improvements, emergency bugfixes, benchmarks and ... well ... disadvantages of DNSP
+Focus on:
+ - anonimity
+ - speed vs cache vs scaling
+ - mantaining anonimity: no extra traces, how to de-patternize traffic, why using HTTP pipelining, etc..
+ - concepts of "shareability" of resources or "the need of mantaining a network functional because of its shared need"
+ - hide away - just DNT. this the P2P of DNS!!
 
 IMPROVEMENTS
 -
